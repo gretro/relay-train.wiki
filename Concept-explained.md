@@ -10,6 +10,6 @@ Relay Train allows different client apps to communicate together without the log
 ## Actions
 Relay Train allows for different actions to be performed:
 * Create a new room (thus setting a given client as leader)
-* Joining a room as a follower
+* Joining a room as a follower / rejoining as a leader
 * Broadcasting a message from the leader to the followers
 * Whispering a message from the followers to the leader
