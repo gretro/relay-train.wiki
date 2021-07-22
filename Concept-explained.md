@@ -7,6 +7,7 @@ Relay Train allows different client apps to communicate together without the log
   * As such, Relay Train does not handle security between the clients. Your WebApp needs to determine ways to implement security. Some security features can be considered in the future.
 * Relay Train does not assume the format of the data. You can use text-based data or binary data.
 
+## Actions
 Relay Train allows for different actions to be performed:
 * Create a new room (thus setting a given client as leader)
 * Joining a room as a follower
